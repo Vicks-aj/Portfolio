@@ -36,7 +36,7 @@ export const projects: Project[] = [
       'Google Calendar sync capability'
     ],
     categories: ['Healthcare', 'Mobile App', 'UX Design'],
-    figmaUrl: 'https://www.figma.com/design/LCgJdkYRTG3np4xgAR1GsV/PillTime?node-id=0-1&t=JdEt5G5X9VP72bJo-1',
+    figmaUrl: 'https://www.figma.com/design/ii7HAssMpOoIIHwNlzUHNR/PillTime?node-id=0-1&t=UnfimGkG1YcE8Z9j-1',
     behanceUrl: 'https://www.behance.net/awojobivictor',
   },
   {
